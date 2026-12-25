@@ -1,1 +1,3 @@
-# ivano-gabriel.github.io
+# Ivano Gabriel
+
+[Portfólio e currículo](https://ivano-gabriel.github.io/)
